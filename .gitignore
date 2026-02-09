@@ -1,0 +1,4 @@
+assignment/
+__pycache__/
+*.pyc
+.cursor/
